@@ -1,25 +1,59 @@
 musicscore
 ==========
-Requires Python 3.11 or newer.
 
-**musicscore** is a python library for generating musicxml data in an intuitive and easy but nevertheless comprehensive way. The generated
-files can be imported in several music notation programs and be processed further if necessary. The preferred software is Finale which
-seems at the moment to have the best implementation of musicxml format files and supports version 4.0.
+``musicscore`` is a Python library for creating MusicXML scores with a
+hierarchical, object-oriented API. It supports Python 3.11 and newer and
+exports scores that can be opened in music notation software.
 
+Features
+--------
 
-For documentation see: `<https://musicscore.readthedocs.io>`_
+* Build scores from parts, measures, staves, voices, beats, chords, and notes.
+* Work with rests, tuplets, lyrics, articulations, dynamics, and score layout.
+* Export the result as MusicXML.
 
-The project can be found on GitHub under: `<https://github.com/alexgorji/musicscore>`_
-
-**musicscore** can be installed via pip:
-
-.. code-block:: console
-
-    (.venv) $ pip install musicscore
-
-
-**musicxml** can also be found in a separate repository under: `<https://github.com/alexgorji/musicxml>` and be installed via pip:
+Installation
+------------
 
 .. code-block:: console
 
-    (.venv) $ pip install musicxml
+   python -m pip install musicscore
+
+Quick start
+-----------
+
+Create a score with a whole-note middle C and export it as MusicXML:
+
+.. code-block:: python
+
+   from pathlib import Path
+
+   from musicscore.chord import Chord
+   from musicscore.part import Part
+   from musicscore.score import Score
+
+   score = Score(title="Hello, MusicXML")
+   part = score.add_child(Part("p1", name="Piano"))
+   part.add_chord(Chord(60, 4))
+   score.export_xml(Path("hello.xml"))
+
+Documentation
+-------------
+
+For more examples and the API reference, see the
+`documentation <https://musicscore.readthedocs.io>`_.
+
+Development
+-----------
+
+Install the test dependencies and run the test suite with Poetry:
+
+.. code-block:: console
+
+   poetry install --with test
+   poetry run pytest
+
+License
+-------
+
+This project is distributed under the MIT license. See ``LICENSE``.

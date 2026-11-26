@@ -1,10 +1,10 @@
 Examples
 ********
 
-All example files can be found on GitHub under `examples <https://github.com/alexgorji/musicscore/tree/master/docs/examples>`_
+All example files can be found on GitHub under `examples <https://github.com/alexgorji/musicscore/tree/main/docs/examples>`_
 
 .. seealso::
-   `LilyPondUnofficialXMLTestSuite <https://github.com/alexgorji/musicscore/tree/master/musicscore/LilyPondUnofficialXMLTestSuite>`_, `MyXMLTestSuite <https://github.com/alexgorji/musicscore/tree/master/musicscore/MyXMLTestSuite>`_ and `unit/integrity tests <https://github.com/alexgorji/musicscore/tree/master/musicscore/tests>`_
+   `LilyPondUnofficialXMLTestSuite <https://github.com/alexgorji/musicscore/tree/main/musicscore/LilyPondUnofficialXMLTestSuite>`_, `MyXMLTestSuite <https://github.com/alexgorji/musicscore/tree/main/musicscore/MyXMLTestSuite>`_ and `unit/integrity tests <https://github.com/alexgorji/musicscore/tree/main/musicscore/tests>`_
 
 Hello World (1)
 ---------------
