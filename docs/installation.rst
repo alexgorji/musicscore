@@ -18,7 +18,7 @@ have to install a supported version on your system (for example via Homebrew or 
     * cd <project>
     * python3 -m venv venv
     * source venv/bin/activate
-    * pip install --upgrade pip
+    * ``pip install --upgrade pip``
 
 .. code-block:: console
 
